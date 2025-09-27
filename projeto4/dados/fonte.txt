@@ -1,0 +1,1 @@
+Peguei o dataset no Kaggle, através do link https://www.kaggle.com/datasets/prajwaldongre/top-dog-breeds-around-the-world 
